@@ -1,0 +1,14 @@
+.next
+node_modules
+dist
+out
+*.log
+.env*.local
+recordings
+.npm-cache
+next-swc-win32-x64-msvc-*.tgz
+react-draggable-*.tgz
+prop-types-*.tgz
+hasown-*.tgz
+package
+.tmp-*
